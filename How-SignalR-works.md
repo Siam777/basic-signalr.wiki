@@ -5,7 +5,7 @@
 
 ![image](https://github.com/Siam777/basic-signalr/assets/48563560/a046ab74-85d7-4753-b065-ee2daf4f7436)
 
-**Hubs**: Hubs are high-level pipelines that handle communication between the client and server. You define methods in a hub class, and clients can call these methods directly.
+**Hubs**: Hubs are high-level pipelines that handle communication between the client and server. We can define methods in a hub class, and clients can call these methods directly.
 
 ### Transports
 
